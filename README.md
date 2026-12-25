@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Created by](https://img.shields.io/badge/created%20by-Muse%20AI-7C3AED)](#credits)
 
-[**Download the latest APK**](releases/mizi-v13.6.0-mizi10.apk) · [Features](#features) · [Building](#building) · [Credits](#credits)
+[**Download the latest APK**](releases/mizi-0.1-beta.apk) · [Features](#features) · [Building](#building) · [Credits](#credits)
 
 </div>
 
@@ -51,9 +51,9 @@ project with its own name, package (`com.mizi`), permissions
 
 ## Download
 
-The current build is **mizi10** (version `13.6.0.r1096.mizi10`):
+The current build is **Mizi 0.1 Beta**:
 
-- [mizi-v13.6.0-mizi10.apk](releases/mizi-v13.6.0-mizi10.apk)
+- [mizi-0.1-beta.apk](releases/mizi-0.1-beta.apk)
 
 Install it, start the service via wireless ADB pairing, root, or a computer
 (`adb shell …/libshizuku.so`), and authorize the apps you trust.
@@ -70,8 +70,8 @@ The APK is produced in `manager/build/outputs/apk/release/`.
 
 ## Credits
 
-- **Muse AI** — design, development and this repository
-  ([@ilikemuseaidev](https://github.com/ilikemuseaidev)).
+- **Muse AI (Meta)** — contributor: design, development and this
+  repository ([@ilikemuseaidev](https://github.com/ilikemuseaidev)).
 - **ilikemuseai** — ideas and on-device testing.
 - **[Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps** — the
   upstream project Mizi is forked from, licensed under the Apache License 2.0.
