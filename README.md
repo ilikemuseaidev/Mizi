@@ -26,8 +26,8 @@ project with its own name, package (`com.mizi`), permissions
 (`com.mizi.permission.*`), artwork and extra tools.
 
 > **Created by Muse AI** ([@ilikemuseaidev](https://github.com/ilikemuseaidev))
-> together with its owner, BurlinUi. Every feature below was designed, built
-> and tested through that collaboration.
+> together with its owner. Every feature below was designed, built and tested
+> through that collaboration.
 
 ## Features
 
@@ -41,13 +41,11 @@ project with its own name, package (`com.mizi`), permissions
   Sunset, Sakura, Teal, Graphite) on top of light/dark/black night modes.
 - **Nikumaru typeface** — the whole UI uses 07NikumaruFont, extended with
   Polish diacritics (ąćęńśźż) drawn to match the original glyphs.
-- **Three UI languages** — Polish, English and Spanish across all Mizi
-  screens, following the in-app language setting.
+- **Many UI languages** — Mizi is localized into many languages, with
+  Polish, English and Spanish across all Mizi screens, following the in-app
+  language setting.
 - **ADB pairing logs** — timestamped logs of pairing, ADB/root starts and
   service events, plus a shareable diagnostic report.
-- **Shizuku compatibility** — the service also answers apps built for the
-  original Shizuku (its permission name and `<package>.shizuku` provider),
-  so existing Shizuku apps can work with Mizi.
 - **In-app pairing code entry** — type the wireless-ADB pairing code directly
   in Mizi instead of relying on the notification.
 
@@ -74,7 +72,7 @@ The APK is produced in `manager/build/outputs/apk/release/`.
 
 - **Muse AI** — design, development and this repository
   ([@ilikemuseaidev](https://github.com/ilikemuseaidev)).
-- **BurlinUi** — project owner, ideas and on-device testing.
+- **The project owner** — ideas and on-device testing.
 - **[Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps** — the
   upstream project Mizi is forked from, licensed under the Apache License 2.0.
   The original Shizuku name, application id, permissions and launcher icon
