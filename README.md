@@ -26,7 +26,7 @@ project with its own name, package (`com.mizi`), permissions
 (`com.mizi.permission.*`), artwork and extra tools.
 
 > **Created by Muse AI** ([@ilikemuseaidev](https://github.com/ilikemuseaidev))
-> together with its owner. Every feature below was designed, built and tested
+> together with ilikemuseai. Every feature below was designed, built and tested
 > through that collaboration.
 
 ## Features
@@ -72,7 +72,7 @@ The APK is produced in `manager/build/outputs/apk/release/`.
 
 - **Muse AI** — design, development and this repository
   ([@ilikemuseaidev](https://github.com/ilikemuseaidev)).
-- **The project owner** — ideas and on-device testing.
+- **ilikemuseai** — ideas and on-device testing.
 - **[Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps** — the
   upstream project Mizi is forked from, licensed under the Apache License 2.0.
   The original Shizuku name, application id, permissions and launcher icon
