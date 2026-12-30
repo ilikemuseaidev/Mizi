@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Created by](https://img.shields.io/badge/created%20by-Muse%20AI-7C3AED)](#credits)
 
-[**Download the latest APK**](releases/mizi-0.1-beta.apk) · [Features](#features) · [Building](#building) · [Credits](#credits)
+[**Download the latest APK**](releases/mizi-0.2-beta.apk) · [Features](#features) · [Building](#building) · [Credits](#credits)
 
 </div>
 
@@ -36,7 +36,7 @@ project with its own name, package (`com.mizi`), permissions
   shortcuts to pairing, terminal and app management.
 - **Mizi Terminal** — a real shell tab that appears once the service is
   running: commands run as `shell` (UID 2000) or root, with preset commands,
-  history and a console-style interface.
+  persistent command history (last 50 commands) and a console-style interface.
 - **Color themes** — 8 accent themes (Mizi Red, Ocean, Violet, Forest,
   Sunset, Sakura, Teal, Graphite) on top of light/dark/black night modes.
 - **Nikumaru typeface** — the whole UI uses 07NikumaruFont, extended with
@@ -51,9 +51,9 @@ project with its own name, package (`com.mizi`), permissions
 
 ## Download
 
-The current build is **Mizi 0.1 Beta**:
+The current build is **Mizi 0.2 Beta**:
 
-- [mizi-0.1-beta.apk](releases/mizi-0.1-beta.apk)
+- [mizi-0.2-beta.apk](releases/mizi-0.2-beta.apk)
 
 Install it, start the service via wireless ADB pairing, root, or a computer
 (`adb shell …/libshizuku.so`), and authorize the apps you trust.
